@@ -1,4 +1,10 @@
-# React + Vite
+## My Contribution
+
+- Worked on backend development.
+- Collaborated with the team on system functionality and integration.
+- Contributed to the development of the Smart Hospital Queue Management System.
+
+ # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
